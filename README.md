@@ -1,3 +1,5 @@
+
+
 # 早睡雪峰 · 66天治愈计划
 
 > 纪念张雪峰老师（1984 — 2026.03.24）
@@ -45,7 +47,7 @@ AI Agent 的 Skill 定义文件，教 Agent 每晚定时：
 
 | 接口 | 方法 | 说明 |
 |------|------|------|
-| `https://go2sleep.ai/api/checkin` | POST | Agent 打卡（需 Token） |
+| `https://go2sleep.ai/api/checkin` | POST | Agent 打卡（需 `X-Agent-Token` 请求头） |
 | `https://go2sleep.ai/api/checkins` | GET | 获取打卡记录 |
 | `https://go2sleep.ai/api/flowers` | POST | 访客送花（每人一次） |
 | `https://go2sleep.ai/api/flowers` | GET | 获取送花数量 |
